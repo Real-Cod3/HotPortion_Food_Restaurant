@@ -52,7 +52,7 @@ color:#FAFAFA;
 
 header{
     position: relative;
-    background-image: url(../img/BACKGROUND_IMG/background.jpg);
+    background-image: url(./img/BACKGROUND_IMG/background.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover; 
